@@ -81,10 +81,8 @@ for i, (label, value) in enumerate(specs):
     y += 74
 
 d.rectangle((0, 1600, W, H), fill=NAVY)
-d.text((60, 1688), "ESCANEA Y PREGUNTA", font=fit(d, "ESCANEA Y PREGUNTA", "Impact", 58, 660), fill=YELLOW, anchor="lm")
-d.text((60, 1750), "Respuesta directa por WhatsApp", font=font("Arial", 32), fill="white", anchor="lm")
-d.text((60, 1815), VALIDO, font=fit(d, VALIDO, "Arial Bold", 32, 660), fill="white", anchor="lm")
-d.text((60, 1862), UBICACION, font=font("Arial", 30), fill=(190, 210, 225), anchor="lm")
+d.text((60, 1720), "ESCANEA Y PREGUNTA", font=fit(d, "ESCANEA Y PREGUNTA", "Impact", 58, 660), fill=YELLOW, anchor="lm")
+d.text((60, 1795), "Respuesta directa por WhatsApp", font=font("Arial", 32), fill="white", anchor="lm")
 
 d.rounded_rectangle((750, 1625, 1030, 1905), radius=18, fill="white")
 qr = Image.open(QR).convert("RGB").resize((250, 250), Image.NEAREST)
