@@ -88,11 +88,11 @@ d.rounded_rectangle((750, 1625, 1030, 1905), radius=18, fill="white")
 qr = Image.open(QR).convert("RGB").resize((250, 250), Image.NEAREST)
 img.paste(qr, (765, 1640))
 
-img.save("anuncio_pc_gamer.png")
+img.save("anuncio_v2.png")
 
 LW, LH = 2550, 3300
 page = Image.new("RGB", (LW, LH), "white")
 big = img.resize((round(W * LH / H), LH), Image.LANCZOS)
 page.paste(big, ((LW - big.width) // 2, 0))
-page.save("anuncio_pc_gamer_carta.pdf", resolution=300)
-print("Listo: anuncio_pc_gamer.png y anuncio_pc_gamer_carta.pdf")
+page.save("anuncio_v2_carta.pdf", resolution=300)
+print("Listo: anuncio_v2.png y anuncio_v2_carta.pdf")
